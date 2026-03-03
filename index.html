@@ -23,20 +23,20 @@
 
             <nav class="landing_nav" id="mainNav">
                 <ul class="landing_nav_links">
-                    <li><a href="#">Exams</a></li>
-                    <li><a href="#">How it works</a></li>
-                    <li><a href="#">Features</a></li>
-                    <li><a href="#">Testimonials</a></li>
+                    <li><a href="#exam">Exams</a></li>
+                    <li><a href="#how">How it works</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
                 </ul>
                 <div class="landing_auth">
-                    <a href="#" style="text-decoration: none; color: var(--landing_text_gray); font-weight: 500;">Log in</a>
-                    <a href="#" class="landing_btn landing_btn_primary">Start for Free</a>
+                    <a href="#" class="login-link">Log in</a>
+                    <a href="#sFree" class="landing_btn landing_btn_primary" >Start for Free</a>
                 </div>
             </nav>
         </div>
     </header>
 
-    <main class="landing_container">
+    <main class="landing_container" >
         <section class="landing_hero">
             <div class="landing_hero_content">
                 <div class="landing_trusted_tag">
@@ -71,7 +71,7 @@
     </main>
 
     <!-- Second Section  -->
-    <section class="landing_exams_section">
+    <section class="landing_exams_section" id="exam">
         <div class="landing_container">
             <span class="landing_wide_tag">Wide Coverage</span>
             <h2>Exams We Cover</h2>
@@ -122,7 +122,7 @@
     </section>
 
     <!-- Third section  -->
-<section class="landing_how_it_works">
+<section class="landing_how_it_works" id="how">
     <div class="landing_container">
         <span class="landing_wide_tag">Simple Process</span>
         <h2>How It Works</h2>
@@ -169,10 +169,10 @@
 </section>
 
 <!-- fourth ection  -->
-<section class="landing_tools_section">
+<section class="landing_tools_section" id="features">
     <div class="landing_container">
         <div style="text-align: center;">
-            <span class="landing_wide_tag" style="background: #e0e7ff;">Powerful Tools</span>
+            <span class="landing_wide_tag landing_heading">Powerful Tools</span>
             <h2>Everything You Need to Succeed</h2>
             <p class="landing_section_desc">A complete toolkit designed to help you prepare effectively and score higher on your exams. </p>
         </div>
@@ -191,7 +191,7 @@
             </div>
 
             <div class="landing_tool_card">
-                <div class="landing_icon_box landing_purple" style="background: #f5f3ff; color: #7c3aed;"><i class="fas fa-chart-bar"></i></div>
+                <div class="landing_icon_box landing_purple"><i class="fas fa-chart-bar"></i></div>
                 <h3>Performance Analytics</h3>
                 <p>Detailed insights into your strengths and weaknesses with topic-wise analysis. </p>
             </div>
@@ -218,7 +218,7 @@
 </section>
 
 <!-- Section 4  -->
- <section class="landing_testimonials">
+ <section class="landing_testimonials" id="testimonials">
     <div class="landing_container">
         <span class="landing_wide_tag">Student Reviews</span>
         <h2>What Students Say</h2>
@@ -377,19 +377,25 @@
 <!-- section 6  -->
 
 
-<section class="landing_container">
+<section class="landing_container" id="sFree">
     <div class="landing_cta_section">
-        <span class="landing_trusted_tag" style="background: rgba(255,255,255,0.1); color: white;">Start your journey today</span>
+        <span class="landing_trusted_tag footerCardBg">Start your journey today</span>
         <h2>Ready to Crack Your Entrance Exam?</h2>
         <p>Join thousands of students preparing smarter every day. Your success story starts here.</p>
-        <div class="landing_hero_actions" style="justify-content: center;">
-            <a href="#" class="landing_btn" style="background: white; color: var(--landing_primary);">Create Free Account →</a>
-            <a href="#" class="landing_btn" style="background: rgba(255,255,255,0.1); color: white; border: 1px solid white;">Learn More</a>
-        </div>
-        <div style="display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 2rem;">
-             <img src="https://i.pravatar.cc/150?u=4" style="width: 30px; border-radius: 50%; border: 2px solid white;">
-             <span>10,000+ students already preparing</span>
-        </div>
+    <div class="landing_hero_actions center-actions">
+    <a href="#" class="landing_btn landing_btn--primary">
+        Create Free Account →
+    </a>
+    <a href="#" class="landing_btn landing_btn--outline">
+        Learn More
+    </a>
+</div>
+<div class="landing_stats">
+    <img src="https://i.pravatar.cc/150?u=4" class="landing_stats_avatar">
+    <span class="landing_stats_text">
+        10,000+ students already preparing
+    </span>
+</div>
     </div>
 </section>
 
@@ -440,7 +446,7 @@
                 <ul class="landing_footer_links">
                     <li><a href="#">Privacy Policy</a></li>
                     <li><a href="#">Terms of Service</a></li>
-                    <li><a href="#">Refund Policy</a></li>
+                  
                 </ul>
             </div>
 

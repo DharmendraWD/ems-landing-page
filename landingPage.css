@@ -7,7 +7,7 @@
             --landing_bg_white: #ffffff;
             --landing_bg_tag: #f3f4f6; 
             --landing_white: #ffffff;
-            
+            --headingBg:#e0e7ff;
             /* Font Sizes */
             --landing_fs_h1: 4rem;
             --landing_fs_p: 1.25rem;
@@ -47,7 +47,43 @@
             background-color: var(--landing_bg_white);
             color: var(--landing_text_dark);
         }
+        .landing_heading{
+            background: var(--headingBg);
+        }
+.footerCardBg{
+    background: rgba(255,255,255,0.1); color: white;
+}
+.center-actions {
+    justify-content: center;
+}
 
+.landing_btn--primary {
+    background: white;
+    color: var(--landing_primary);
+}
+.landing_stats {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.landing_stats_avatar {
+    width: 30px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.landing_stats_text {
+    color: white; 
+}
+
+.landing_btn--outline {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: 1px solid white;
+}
         .landing_container {
             max-width: 1280px;
             margin: 0 auto;
@@ -1022,7 +1058,11 @@
     line-height: 1.5;
     max-width: 220px;
 }
-
+.login-link {
+  text-decoration: none;
+  color: var(--landing_text_gray);
+  font-weight: 500;
+}
 /* MOBILE RESPONSIVE FIXES */
 @media (max-width: 1024px) {
     .landing_steps_container {
